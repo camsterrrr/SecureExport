@@ -1,0 +1,13 @@
+.vs/
+.vscode/
+build/
+Debug/
+manuals/
+vcpkg_installed/
+x64/
+compile_commands.json
+CMakeUserPresets.json
+SecureExport.slnx
+*.vcxproj*
+cmake_install.cmake
+*.log

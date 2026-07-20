@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "argparse",
+    "libpng",
+    "libqrencode",
+    "spdlog",
+    "zlib",
+    "openssl"
+  ]
+}
